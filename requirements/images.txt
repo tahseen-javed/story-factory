@@ -1,6 +1,6 @@
 # Background stage (Python 3.11, CPU). torch comes from the PyTorch CPU index first (see produce.yml).
 diffusers==0.31.0
-transformers==4.46.3
+transformers==5.25.0
 accelerate==1.1.1
 safetensors==0.4.5
 huggingface_hub==0.26.2
